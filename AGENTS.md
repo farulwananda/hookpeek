@@ -19,3 +19,9 @@
 
 - Go 1.27. Before finishing run what CI runs: `go vet ./...`, `go test -race ./...`, and `go build ./cmd/hookpeek`. Format with `gofmt`.
 - Releases are built by `.github/workflows/release.yml` from tags. Don't create tags or releases unless asked.
+
+## Presentation PDFs
+
+- Put presentation PDFs in `docs/presentations/`, never in `prd/`, `assets/`, or the repo root.
+- File name: `<topic>-<YYYY-MM-DD>.pdf`, topic in lowercase kebab-case in the document's language (e.g. `alur-bisnis-progres-fitur-2026-12-07.pdf`). The date is when the content was current, not the export date.
+- A new edition of the same topic replaces the old file (git history keeps old editions). Update its link in `docs/README.md` (or in `docs/presentations/README.md` when the repo keeps that index, linked from `docs/README.md`) in the same commit.
